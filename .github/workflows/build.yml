@@ -33,7 +33,8 @@ jobs:
           image: ${{ env.IMAGE_NAME }}
           tags: ${{ env.IMAGE_TAGS }}
           platforms: linux/amd64, linux/arm64
-          annotations: |
+          labels: |
+            org.opencontainers.image.title=fedora-builder
             org.opencontainers.image.source=${{ github.repositoryUrl }}
             org.opencontainers.image.description="Fedora C/C++ build container"
           containerfiles: |
