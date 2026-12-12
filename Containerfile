@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:45@sha256:bf8b6c0544f23a3d17843aad2a5d9d9b5f5be9ace103ff3988adcb90e76d9e9a
+FROM registry.fedoraproject.org/fedora:46@sha256:87603fbfc856974d9ba5a6670e9eb9232c8f6b92513f2fd8b2b74acf937f4d8a
 
 RUN --mount=type=cache,id=dnf-fedora-45,target=/var/cache/libdnf5 \
      dnf builddep -y kernel && \
